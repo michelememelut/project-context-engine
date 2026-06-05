@@ -1,0 +1,26 @@
+{
+  "name": "project-context-engine",
+  "version": "1.0.0",
+  "description": "OpenClaw plugin that dynamically injects relevant PROJECT.md context based on project mentions in messages",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "openclaw": {
+    "type": "plugin",
+    "hooks": ["message:preprocessed"],
+    "contextEngines": ["project-context"]
+  },
+  "keywords": ["openclaw", "plugin", "context-engine", "project-context"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "openclaw": "^1.0.0"
+  },
+  "peerDependencies": {
+    "openclaw": ">=1.0.0"
+  }
+}
