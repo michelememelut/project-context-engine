@@ -1,0 +1,40 @@
+{
+  "id": "project-context-engine",
+  "name": "project-context-engine",
+  "displayName": "Project Context Engine",
+  "version": "1.0.0",
+  "description": "Dynamically injects PROJECT.md context when you mention a project name. Detects new projects during brainstorming.",
+  "author": "michelememelut",
+  "license": "MIT",
+  "homepage": "https://github.com/michelememelut/project-context-engine",
+  "repository": "https://github.com/michelememelut/project-context-engine",
+  "keywords": ["context-engine", "project", "memory", "dynamic-context"],
+  "entryPoint": "index.ts",
+  "hooks": ["message:preprocessed"],
+  "contextEngines": ["project-context"],
+  "capabilities": {
+    "contextEngine": true,
+    "hooks": true
+  },
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true,
+        "description": "Enable or disable the plugin"
+      }
+    }
+  },
+  "peerDependencies": {
+    "openclaw": ">=1.0.0"
+  },
+  "openclaw": {
+    "compat": {
+      "pluginApi": "1"
+    },
+    "build": {
+      "openclawVersion": "2026.4.14"
+    }
+  }
+}

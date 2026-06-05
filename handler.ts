@@ -37,7 +37,7 @@ export const messagePreprocessedHandler: HookHandler = async (ctx, next) => {
       // If no known projects matched, check if this might be a new project
       if (matched.length === 0) {
         const suggestion = detectNewProject(
-          ctx.sessionKey,
+          ctx.sessionKey ?? "unknown",
           ctx.message,
           ctx.workspaceRoot
         );

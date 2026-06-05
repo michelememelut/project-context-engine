@@ -17,6 +17,8 @@ export interface HookContext {
   readonly meta: Record<string, unknown>;
   /** Workspace root — absolute path, no trailing slash. */
   readonly workspaceRoot: string;
+  /** Session key for the current conversation. */
+  readonly sessionKey?: string;
 }
 
 export interface AssembleContext {
